@@ -1,0 +1,19 @@
+{
+  "train": 17136,
+  "validation": 4284,
+  "test": 5356,
+  "logistic_regression": {
+    "threshold": 0.7404,
+    "roc_auc": 0.8715767050741384,
+    "recall": 0.5214991952172914,
+    "false_positive_rate": 0.033763654419066536,
+    "precision": 0.9852302345786272
+  },
+  "gradient_boosting": {
+    "threshold": 0.7803,
+    "roc_auc": 0.9046352469937387,
+    "recall": 0.6668199586111749,
+    "false_positive_rate": 0.06156901688182721,
+    "precision": 0.9790681971640783
+  }
+}
