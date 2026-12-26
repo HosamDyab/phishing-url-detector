@@ -1,3 +1,5 @@
+![phishing-url-detector, by Hosam Dyab](docs/banner.webp)
+
 # phishing-url-detector
 
 [![CI](https://github.com/HosamDyab/phishing-url-detector/actions/workflows/ci.yml/badge.svg)](https://github.com/HosamDyab/phishing-url-detector/actions/workflows/ci.yml)
@@ -52,6 +54,10 @@ The model is stored as JSON. A pickle file can execute code when it is loaded, w
 ## Limits
 
 One in three phishing URLs is missed, so this is a signal for triage and not a filter to rely on alone. Short URLs with a path can be flagged wrongly: `https://orf.at/stories/3412345/`, a news article, scores 0.82. The data is from 2020, and attackers change their habits.
+
+## Tests
+
+![Test run of phishing-url-detector, shortened](docs/tests.webp)
 
 ## Development
 
