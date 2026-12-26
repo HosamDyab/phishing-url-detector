@@ -4,6 +4,8 @@
 
 Scores URLs for phishing with a gradient boosting model. Only the text of the URL is analysed: nothing is visited, so checking a link never alerts the attacker. Inference runs on plain Python without any dependency.
 
+![phishing-url-detector running in a terminal](docs/screenshot.webp)
+
 ## Install and run
 
 ```bash
